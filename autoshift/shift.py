@@ -34,8 +34,12 @@ from autoshift.common import _L, settings
 from autoshift.models import Key
 
 base_url = "https://shift.gearboxsoftware.com"
+# SHiFT's WAF answers 403 Forbidden to non-browser clients. It needs a browser
+# User-Agent and, on page routes such as /home and /rewards, an Accept header that
+# names text/html: httpx's default `Accept: */*` is refused there.
 user_agent_header = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
 }
 
 def json_headers(token: str) -> dict[str, str]:
