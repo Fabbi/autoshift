@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.2](https://github.com/zarmstrong/autoshift/compare/v2.1.1...v2.1.2) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** bump lxml from 6.1.3 to 6.2.1 ([#40](https://github.com/zarmstrong/autoshift/issues/40)) ([f3ae143](https://github.com/zarmstrong/autoshift/commit/f3ae143630524c16e6d7b3c5b0fd46e86c3e70f8))
+
 ## [2.1.1](https://github.com/zarmstrong/autoshift/compare/v2.1.0...v2.1.1) (2026-11-23)
 
 
